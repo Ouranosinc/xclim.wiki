@@ -16,7 +16,7 @@
 
 * Expertise required : Python2/3 package development, netcdf format, unit testing, climate data, Dask, multiprocessing, manipulation, / github tools
 
-* Resources ~800-1000h ( Travis, Sebastien, David, Trevor, Phil, Mourad)[1]
+* Resources ~800-1000h: Travis, Sebastien, David, Trevor, Phil, Mourad
 
 * Complete documentation of Hailstorm package
 
