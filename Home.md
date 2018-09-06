@@ -6,4 +6,4 @@
 
 ## [Contributing](https://github.com/Ouranosinc/xclim/blob/master/.github/CONTRIBUTING.rst)
 
-## [[Varia]]
+## [[Development Notes]]
