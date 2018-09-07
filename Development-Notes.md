@@ -1,4 +1,4 @@
-# xarray.open_mfdataset vs xarray.open_dataset + xarray.concat
+## xarray.open_mfdataset vs xarray.open_dataset + xarray.concat
 
 Made a quick test performing a typical calculation on a subset of the data (time and region) contained in different netCDF files. 
 
