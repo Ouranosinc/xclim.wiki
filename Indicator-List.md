@@ -19,5 +19,5 @@ Consecutive dry days | Maximum number of consecutive days with precip < 1mm | Da
 Heavy precipitation days index | Number of days when precipitation >10mm | Days
 Heavy precipitation days | Number of days when precipitation >20mm | days
 Monthly Temperature variability | Standard deviation of monthly temperature (over e.g 30-year period) | °C
-Monthly Precipitation variability | Coefficient of variation of monthly precipitation (over e.g. 30-year period) | [x]
+Monthly Precipitation variability | Coefficient of variation of monthly precipitation (over e.g. 30-year period) | -
 
