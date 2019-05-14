@@ -12,12 +12,12 @@
 
 ## Xclim (30 min)
 - Indices couverts
-- Exemples d'utilisation (Travis - started)
-- Performance (chunking, dask) (Travis - started)
+- Exemples d'utilisation 
+- Performance (chunking, dask) 
 
 ## Exercices pratiques (1h)
-- Calculs de climatologies (Travis - started)
-- Statistiques d'ensembles (Travis - started)
-- Graphiques (Travis - started)
+- Calculs de climatologies 
+- Statistiques d'ensembles 
+- Graphiques 
 
 
