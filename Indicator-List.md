@@ -5,7 +5,7 @@ Cold spell index | Days that are part of a cold spell (5 or more consecutive day
 Freeze/thaw cycles | days when Tmax >0°C and Tmin < 0°C | # of days / year
 Very hot days | Days when Tmax > 30°C | # of days / year
 Cooling degree days | Air conditioning indicator: number of degrees a given day’s Tavg is >18°C | Sum of degree days / year
-Heating degree days | Heating indicator: number of degrees a given day’s Tavgis <18°C | Sum of degree days / year
+Heating degree days | Heating indicator: number of degrees a given day’s Tavg is <18°C | Sum of degree days / year
 Freshet start | First day of year that is followed by >5 consecutive days each having Tavg > 0°C | Day of year
 Winter rain | Ratio of rainfall to total precipitation during December/January/February(rainfall assumed when Tavg > 0°C) | ratio
 Possible rain-on-snow events | Days with rainfall that followed 7 or more days of Tavg< 0°C    (rainfall assumed when Tavg > 0°C) | # of days / year
