@@ -23,21 +23,27 @@ Nom du produit de référence
 - [ ] obs
 - [ ] ref
 - [ ] y
+- [ ] y_train
 - [ ] target
 - [ ] predictand
+- [ ] destination 
 
 Nom du produit biaisé servant à calibrer
 - [ ] hist
 - [ ] x
+- [ ] x_train
 - [ ] source
 - [ ] predictor
+- [ ] origin
 
 Nom du produit biaisé devant être corrigé (peut être en climat présent, passé ou futur)
 - [ ] fut
 - [ ] x
+- [ ] x_predict
 - [ ] predictor
 
 Nom du résultat de la correction de biais (seulement requis pour la documentation)
 - [ ] scen
 - [ ] out
 - [ ] corrected
+- [ ] y_predict
