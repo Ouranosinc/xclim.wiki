@@ -2,7 +2,9 @@ Propositions de terminologie pour les variables, modules et algorithmes de corre
 
 Nom du module xclim: 
 - [ ] downscaling
-- [ ] sd
+- [ ] sd (statistical downscaling)
+- [ ] sdba ((statistical downscaling and bias adjustment) 
+- [ ] sdbc ((statistical downscaling and bias correction) 
 - [ ] bias_correct
 - [ ] bias_adjust
 - [ ] mos (model output statistics)
@@ -19,31 +21,17 @@ Nom de la fonction appliquant la correction
 - [ ] apply
 - [ ] correct
 
+Combinaison de noms d'inputs (observations, simulation en calibration, simulation à corriger)
+
 Nom du produit de référence
-- [ ] obs
-- [ ] ref
-- [ ] y
-- [ ] y_train
-- [ ] target
-- [ ] predictand
-- [ ] destination 
-
-Nom du produit biaisé servant à calibrer
-- [ ] hist
-- [ ] x
-- [ ] x_train
-- [ ] source
-- [ ] predictor
-- [ ] origin
-
-Nom du produit biaisé devant être corrigé (peut être en climat présent, passé ou futur)
-- [ ] fut
-- [ ] x
-- [ ] x_predict
-- [ ] predictor
+- [ ] obs, hist, fut
+- [ ] ref, hist, fut
+- [ ] obs, hist, sim
+- [ ] target, source, adjust
+- [ ] y, x, x
+- [ ] y_{calib}, x_{calib}, x_{apply}  (remplacer par les choix plus haut)
 
 Nom du résultat de la correction de biais (seulement requis pour la documentation)
 - [ ] scen
-- [ ] out
-- [ ] corrected
-- [ ] y_predict
+- [ ] scenario
+- [ ] y_{apply}
